@@ -170,6 +170,8 @@ def main(results, complements, c10, conditional, patterns, verification, reports
         run_id=manifest['run_id'],complements_run=comp['run_id'],sources=sources,outputs=outputs),
         ensure_ascii=False,indent=2),encoding='utf-8')
     print('Current interactive views rebuilt; verified sources:',len(sources))
+    from build_regional_forests import main as build_forests
+    build_forests()
 
 
 if __name__=='__main__':

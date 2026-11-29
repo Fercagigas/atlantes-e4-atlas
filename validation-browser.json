@@ -10,5 +10,15 @@
     "Estudio y psicometría",
     "Random forest",
     "QCA por niveles"
-  ]
+  ],
+  "regional_forests": {
+    "checked_at": "2026-11-29T09:02:33.0522863+01:00",
+    "console_errors": 0,
+    "result": "PASS",
+    "checks": [
+      "Africa uses its own tree image",
+      "SEAR lists all four inapplicability reasons",
+      "Africa ordered forest is shown without complete predictive evaluation"
+    ]
+  }
 }

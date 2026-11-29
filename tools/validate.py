@@ -92,6 +92,10 @@ def main():
     latest=jsdata('data/latest-results.js','window.ATLAS_LATEST=')
     assert len(latest['qca'])==18
     assert {r['unidad'] for r in latest['moderation']}==set(source_manifest['parametros']['unidades'])
+    forest_audit=json.loads((SITE/'data/regional-forests-audit.json').read_text(encoding='utf-8'))
+    assert forest_audit['run_id']==source_manifest['run_id'] and forest_audit['tasks']==72
+    for path,digest in forest_audit['sources'].items():
+        assert hashlib.sha256((ROOT/path).read_bytes()).hexdigest()==digest,path
     size=sum(p.stat().st_size for p in SITE.rglob('*') if p.is_file())
     assert size<1_000_000_000,'Site exceeds GitHub Pages 1 GB size'
     report={'result':'PASS','catalog_entries':len(catalog),'original_files':len(actual),'result_files_covered':len(all_results),'bytes_verified':sum(f['bytes'] for f in actual.values()),'site_bytes':size,'data_tables':{k:len(v) for k,v in data['tables'].items()},'measurement_sources_verified':len(measurement['sources']),'context_and_paper_sources_verified':len(context['sources']),'browser_visual_review':'See validation-browser.json for the separately recorded browser review.'}

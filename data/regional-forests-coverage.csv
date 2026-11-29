@@ -1,0 +1,73 @@
+﻿population,sample,method,state,estimated,reason,run_id,source
+mundo,depurada,Bosque original,ok,True,,20261128_174623_954450,resultados/mundo/depurada/17b_random_forest/unidad
+mundo,depurada,Bosque ordenado,ok,True,,20261128_174623_954450,resultados/mundo/depurada/17c_bosque_ordenado/unidad
+mundo,depurada,Repetición opcional,ok,True,,20261128_174623_954450,resultados/mundo/depurada/17d_bosque_repeticion/unidad
+mundo,depurada,Bosque flexible,ok,True,,20261128_174623_954450,resultados/mundo/depurada/17e_bosque_flexible/unidad
+mundo,completa,Bosque original,ok,True,,20261128_174623_954450,resultados/mundo/completa/17b_random_forest/unidad
+mundo,completa,Bosque ordenado,ok,True,,20261128_174623_954450,resultados/mundo/completa/17c_bosque_ordenado/unidad
+mundo,completa,Repetición opcional,ok,True,,20261128_174623_954450,resultados/mundo/completa/17d_bosque_repeticion/unidad
+mundo,completa,Bosque flexible,ok,True,,20261128_174623_954450,resultados/mundo/completa/17e_bosque_flexible/unidad
+AFR,depurada,Bosque original,ok,True,,20261128_174623_954450,resultados/AFR/depurada/17b_random_forest/unidad
+AFR,depurada,Bosque ordenado,ok,False,Ejecución completada sin árboles factibles: ninguna remuestra cumplió las restricciones del bosque ordenado; no hay RMSE evaluable.,20261128_174623_954450,resultados/AFR/depurada/17c_bosque_ordenado/unidad
+AFR,depurada,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/AFR/depurada/17d_bosque_repeticion/unidad
+AFR,depurada,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/AFR/depurada/17e_bosque_flexible/unidad
+AFR,completa,Bosque original,ok,True,,20261128_174623_954450,resultados/AFR/completa/17b_random_forest/unidad
+AFR,completa,Bosque ordenado,ok,False,Ejecución completada sin árboles factibles: ninguna remuestra cumplió las restricciones del bosque ordenado; no hay RMSE evaluable.,20261128_174623_954450,resultados/AFR/completa/17c_bosque_ordenado/unidad
+AFR,completa,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/AFR/completa/17d_bosque_repeticion/unidad
+AFR,completa,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/AFR/completa/17e_bosque_flexible/unidad
+AMR,depurada,Bosque original,ok,True,,20261128_174623_954450,resultados/AMR/depurada/17b_random_forest/unidad
+AMR,depurada,Bosque ordenado,ok,False,Ejecución completada sin árboles factibles: ninguna remuestra cumplió las restricciones del bosque ordenado; no hay RMSE evaluable.,20261128_174623_954450,resultados/AMR/depurada/17c_bosque_ordenado/unidad
+AMR,depurada,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/AMR/depurada/17d_bosque_repeticion/unidad
+AMR,depurada,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/AMR/depurada/17e_bosque_flexible/unidad
+AMR,completa,Bosque original,ok,True,,20261128_174623_954450,resultados/AMR/completa/17b_random_forest/unidad
+AMR,completa,Bosque ordenado,ok,False,Ejecución completada sin árboles factibles: ninguna remuestra cumplió las restricciones del bosque ordenado; no hay RMSE evaluable.,20261128_174623_954450,resultados/AMR/completa/17c_bosque_ordenado/unidad
+AMR,completa,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/AMR/completa/17d_bosque_repeticion/unidad
+AMR,completa,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/AMR/completa/17e_bosque_flexible/unidad
+EMR,depurada,Bosque original,ok,True,,20261128_174623_954450,resultados/EMR/depurada/17b_random_forest/unidad
+EMR,depurada,Bosque ordenado,ok,False,Ejecución completada sin árboles factibles: ninguna remuestra cumplió las restricciones del bosque ordenado; no hay RMSE evaluable.,20261128_174623_954450,resultados/EMR/depurada/17c_bosque_ordenado/unidad
+EMR,depurada,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/EMR/depurada/17d_bosque_repeticion/unidad
+EMR,depurada,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/EMR/depurada/17e_bosque_flexible/unidad
+EMR,completa,Bosque original,ok,True,,20261128_174623_954450,resultados/EMR/completa/17b_random_forest/unidad
+EMR,completa,Bosque ordenado,ok,False,Ejecución completada sin árboles factibles: ninguna remuestra cumplió las restricciones del bosque ordenado; no hay RMSE evaluable.,20261128_174623_954450,resultados/EMR/completa/17c_bosque_ordenado/unidad
+EMR,completa,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/EMR/completa/17d_bosque_repeticion/unidad
+EMR,completa,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/EMR/completa/17e_bosque_flexible/unidad
+EUR,depurada,Bosque original,ok,True,,20261128_174623_954450,resultados/EUR/depurada/17b_random_forest/unidad
+EUR,depurada,Bosque ordenado,ok,False,"Árboles factibles en algunos pliegues, pero cobertura predictiva incompleta; no hay RMSE evaluable para la población.",20261128_174623_954450,resultados/EUR/depurada/17c_bosque_ordenado/unidad
+EUR,depurada,Repetición opcional,no_aplicable,False,Ninguna configuración completó los órdenes en la validación interna.,20261128_174623_954450,resultados/EUR/depurada/17d_bosque_repeticion/unidad
+EUR,depurada,Bosque flexible,ok,True,,20261128_174623_954450,resultados/EUR/depurada/17e_bosque_flexible/unidad
+EUR,completa,Bosque original,ok,True,,20261128_174623_954450,resultados/EUR/completa/17b_random_forest/unidad
+EUR,completa,Bosque ordenado,ok,True,,20261128_174623_954450,resultados/EUR/completa/17c_bosque_ordenado/unidad
+EUR,completa,Repetición opcional,no_aplicable,False,Ninguna configuración completó los órdenes en la validación interna.,20261128_174623_954450,resultados/EUR/completa/17d_bosque_repeticion/unidad
+EUR,completa,Bosque flexible,ok,True,,20261128_174623_954450,resultados/EUR/completa/17e_bosque_flexible/unidad
+SEAR,depurada,Bosque original,no_aplicable,False,"N observado=10; se requieren 20 países, variación de I13 y algún predictor observado.",20261128_174623_954450,resultados/SEAR/depurada/17b_random_forest/unidad
+SEAR,depurada,Bosque ordenado,no_aplicable,False,Se requiere variación en I13 y al menos 20 países con I13 observado.,20261128_174623_954450,resultados/SEAR/depurada/17c_bosque_ordenado/unidad
+SEAR,depurada,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/SEAR/depurada/17d_bosque_repeticion/unidad
+SEAR,depurada,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/SEAR/depurada/17e_bosque_flexible/unidad
+SEAR,completa,Bosque original,no_aplicable,False,"N observado=10; se requieren 20 países, variación de I13 y algún predictor observado.",20261128_174623_954450,resultados/SEAR/completa/17b_random_forest/unidad
+SEAR,completa,Bosque ordenado,no_aplicable,False,Se requiere variación en I13 y al menos 20 países con I13 observado.,20261128_174623_954450,resultados/SEAR/completa/17c_bosque_ordenado/unidad
+SEAR,completa,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/SEAR/completa/17d_bosque_repeticion/unidad
+SEAR,completa,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/SEAR/completa/17e_bosque_flexible/unidad
+WPR,depurada,Bosque original,ok,True,,20261128_174623_954450,resultados/WPR/depurada/17b_random_forest/unidad
+WPR,depurada,Bosque ordenado,ok,False,Ejecución completada sin árboles factibles: ninguna remuestra cumplió las restricciones del bosque ordenado; no hay RMSE evaluable.,20261128_174623_954450,resultados/WPR/depurada/17c_bosque_ordenado/unidad
+WPR,depurada,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/WPR/depurada/17d_bosque_repeticion/unidad
+WPR,depurada,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/WPR/depurada/17e_bosque_flexible/unidad
+WPR,completa,Bosque original,ok,True,,20261128_174623_954450,resultados/WPR/completa/17b_random_forest/unidad
+WPR,completa,Bosque ordenado,ok,False,Ejecución completada sin árboles factibles: ninguna remuestra cumplió las restricciones del bosque ordenado; no hay RMSE evaluable.,20261128_174623_954450,resultados/WPR/completa/17c_bosque_ordenado/unidad
+WPR,completa,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/WPR/completa/17d_bosque_repeticion/unidad
+WPR,completa,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/WPR/completa/17e_bosque_flexible/unidad
+asia_pacifico,depurada,Bosque original,ok,True,,20261128_174623_954450,resultados/asia_pacifico/depurada/17b_random_forest/unidad
+asia_pacifico,depurada,Bosque ordenado,ok,False,Ejecución completada sin árboles factibles: ninguna remuestra cumplió las restricciones del bosque ordenado; no hay RMSE evaluable.,20261128_174623_954450,resultados/asia_pacifico/depurada/17c_bosque_ordenado/unidad
+asia_pacifico,depurada,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/asia_pacifico/depurada/17d_bosque_repeticion/unidad
+asia_pacifico,depurada,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/asia_pacifico/depurada/17e_bosque_flexible/unidad
+asia_pacifico,completa,Bosque original,ok,True,,20261128_174623_954450,resultados/asia_pacifico/completa/17b_random_forest/unidad
+asia_pacifico,completa,Bosque ordenado,ok,False,Ejecución completada sin árboles factibles: ninguna remuestra cumplió las restricciones del bosque ordenado; no hay RMSE evaluable.,20261128_174623_954450,resultados/asia_pacifico/completa/17c_bosque_ordenado/unidad
+asia_pacifico,completa,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/asia_pacifico/completa/17d_bosque_repeticion/unidad
+asia_pacifico,completa,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/asia_pacifico/completa/17e_bosque_flexible/unidad
+asia_pacifico_i8global,depurada,Bosque original,ok,True,,20261128_174623_954450,resultados/asia_pacifico_i8global/depurada/17b_random_forest/unidad
+asia_pacifico_i8global,depurada,Bosque ordenado,ok,False,Ejecución completada sin árboles factibles: ninguna remuestra cumplió las restricciones del bosque ordenado; no hay RMSE evaluable.,20261128_174623_954450,resultados/asia_pacifico_i8global/depurada/17c_bosque_ordenado/unidad
+asia_pacifico_i8global,depurada,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/asia_pacifico_i8global/depurada/17d_bosque_repeticion/unidad
+asia_pacifico_i8global,depurada,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/asia_pacifico_i8global/depurada/17e_bosque_flexible/unidad
+asia_pacifico_i8global,completa,Bosque original,ok,True,,20261128_174623_954450,resultados/asia_pacifico_i8global/completa/17b_random_forest/unidad
+asia_pacifico_i8global,completa,Bosque ordenado,ok,False,Ejecución completada sin árboles factibles: ninguna remuestra cumplió las restricciones del bosque ordenado; no hay RMSE evaluable.,20261128_174623_954450,resultados/asia_pacifico_i8global/completa/17c_bosque_ordenado/unidad
+asia_pacifico_i8global,completa,Repetición opcional,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/asia_pacifico_i8global/completa/17d_bosque_repeticion/unidad
+asia_pacifico_i8global,completa,Bosque flexible,no_aplicable,False,Se requieren al menos 50 países con I13 observado y variable.,20261128_174623_954450,resultados/asia_pacifico_i8global/completa/17e_bosque_flexible/unidad

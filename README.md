@@ -59,3 +59,5 @@ node GithubPages/tools/qa_dom.cjs <ruta-a-jsdom>
 `validation.json` comprueba bytes, hashes, cobertura, fuentes psicométricas y contextuales, paper y tamaño. `validation-dom.json` comprueba las 15 vistas, 144 combinaciones regionales y de casuística, contexto por región/muestra/casuística, selección de flechas, diagnósticos, filtros, tablas y visores. `validation-plotly.json` valida los esquemas gráficos. La prueba DOM sustituye el renderizado de Plotly y no equivale a revisión visual en un navegador real.
 
 Las afiliaciones individuales, contactos y ORCID quedan pendientes. Las fuentes mantienen sus condiciones de uso; esta carpeta no asigna nuevas licencias a datos ni logotipos. Créditos en `THIRD_PARTY_NOTICES.md`.
+
+La vista de bosques permite seleccionar las nueve poblaciones y ambas muestras. La auditoría de las 72 tareas distingue 25 con evaluación predictiva, 13 completadas sin evaluación completa y 34 no aplicables. Las restricciones y los diagnósticos se conservan junto a cada resultado; los detalles mundiales se identifican expresamente.

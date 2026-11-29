@@ -1,0 +1,10 @@
+{
+  "result": "PASS",
+  "cohorts": 18,
+  "tasks": 72,
+  "checks": [
+    "Every population and sample uses its own source records and figures",
+    "Inapplicable tasks retain reasons",
+    "Completed tasks without full predictive evaluation are not labeled evaluated"
+  ]
+}

@@ -16,9 +16,9 @@ w.TextDecoder=TextDecoder;w.TextEncoder=TextEncoder;w.DecompressionStream=Decomp
 w.HTMLDialogElement.prototype.showModal=function(){this.open=true};w.HTMLDialogElement.prototype.close=function(){this.open=false};
 w.HTMLElement.prototype.scrollIntoView=function(){};
 Object.defineProperty(w.HTMLElement.prototype,'clientWidth',{get(){return 900}});
-for(const file of ['assets/vendor/d3.min.js','data/geography.js','data/study.js','data/catalog.js','data/measurement.js','data/context.js','data/latest-results.js','data/tutor-tree.js','data/regional-networks.js','data/c10-models.js'])w.eval(fs.readFileSync(path.join(root,file),'utf8'));
+for(const file of ['assets/vendor/d3.min.js','data/geography.js','data/study.js','data/catalog.js','data/measurement.js','data/context.js','data/latest-results.js','data/regional-forests.js','data/tutor-tree.js','data/regional-networks.js','data/c10-models.js'])w.eval(fs.readFileSync(path.join(root,file),'utf8'));
 const appended=w.document.head.append.bind(w.document.head);w.document.head.append=(element)=>{if(element.tagName==='SCRIPT'&&element.src.includes('/data/records/')){const file=element.src.split('/data/records/')[1];w.eval(fs.readFileSync(path.join(root,'data/records',file),'utf8'));return}return appended(element)};
-w.eval(fs.readFileSync(path.join(root,'assets/research.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/context.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/findings.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/latest.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/interactive.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/sem-models.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/reader.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/app.js'),'utf8')+'\nObject.assign(window,{state,render,researchDirection});');
+w.eval(fs.readFileSync(path.join(root,'assets/research.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/context.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/findings.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/regional-forests.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/latest.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/interactive.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/sem-models.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/reader.js'),'utf8')+'\n'+fs.readFileSync(path.join(root,'assets/app.js'),'utf8')+'\nObject.assign(window,{state,render,researchDirection});');
 const tick=()=>new Promise(resolve=>setTimeout(resolve,50));
 async function run(){
  assert.equal(w.state.view,'medicion','The atlas opens with psychometrics');
@@ -46,6 +46,24 @@ async function run(){
  const views=['medicion','regiones','modelos','contexto','moderacion','qca','bosques','dependencias','robustez','simulacion','complementarios','catalogo','figuras','metodologia','documentacion'];
  for(const view of views){w.eval(`state.view=${JSON.stringify(view)};render()`);await tick();assert(w.document.querySelector('#main h1'),view+' missing heading');assert(!w.document.querySelector('#main').textContent.includes('No se ha podido cargar parte'),view+' rendering error');}
  w.eval("state.view='bosques';render()");
+ for(const [key,records] of Object.entries(w.ATLAS_FORESTS.cohorts)){
+  assert(records.every(r=>typeof r.estimated==='boolean'),'Explicit evaluability for every forest task');
+  const [unit,sample]=key.split('/');
+  w.document.querySelector('#rf-unit').value=unit;
+  w.document.querySelector('#rf-sample').value=sample;
+  w.document.querySelector('#rf-sample').onchange();
+  assert.equal(w.document.querySelectorAll('#rf-methods [data-open]').length,4,key+' four methods');
+  assert(w.document.querySelector('#rf-status').textContent.includes(records.filter(r=>r.estimated).length+' de 4'));
+  assert.deepEqual(Array.from(w.document.querySelectorAll('#rf-methods [data-open]'),b=>b.dataset.open),Array.from(records,r=>r.record_id));
+  for(const r of records)if(!r.estimated)assert(w.document.querySelector('#rf-methods').textContent.includes(r.reason));
+  const figures=records.flatMap(r=>r.figures);
+  if(figures.length)assert.equal(w.document.querySelector('#rf-image').getAttribute('src'),figures[0].url);
+  else assert.equal(w.document.querySelector('#rf-image'),null);
+ }
+ if(process.env.ATLAS_FORESTS_ONLY==='1'){
+  const report={result:'PASS',cohorts:Object.keys(w.ATLAS_FORESTS.cohorts).length,tasks:Object.values(w.ATLAS_FORESTS.cohorts).flat().length,checks:['Every population and sample uses its own source records and figures','Inapplicable tasks retain reasons','Completed tasks without full predictive evaluation are not labeled evaluated']};
+  fs.writeFileSync(path.join(root,'validation-forests.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));w.close();return;
+ }
  assert.deepEqual(Array.from(plots.filter(p=>p.id==='lf-rmse').at(-1).traces[0].x),Array.from(w.ATLAS_LATEST.forest.rmse),'Forest errors come from the current calculation');
  assert.deepEqual(Array.from(plots.filter(p=>p.id==='lf-repeat').at(-1).traces[0].y),Array.from(w.ATLAS_LATEST.forest.repeat_percent),'Repeat distribution comes from current held-out arrivals');
  w.eval("state.view='modelos';render()");
