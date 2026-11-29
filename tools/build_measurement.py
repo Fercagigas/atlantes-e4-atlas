@@ -3,13 +3,12 @@ from pathlib import Path
 import hashlib
 import json
 
-ROOT=Path(__file__).resolve().parents[2]
-SITE=ROOT/'GithubPages'
+from paths import ROOT, SITE, require_complete
 METHODS=['03_psicometria','04a_ave','04b_htmt','04e_omega_h','04f_efa','04g_unifactorial','04_validez_discriminante']
 
 def main():
     manifest=json.loads((ROOT/'resultados/_procedencia/manifiesto.json').read_text(encoding='utf-8'))
-    assert manifest['run_id']=='20261018_definitiva' and manifest['finalized']
+    require_complete(manifest)
     output={'run_id':manifest['run_id'],'diagnostics':{},'sources':{}}
     for unit in manifest['parametros']['unidades']:
         for sample in ['depurada','completa']:

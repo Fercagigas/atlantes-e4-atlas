@@ -1,8 +1,10 @@
 {
-  "run_id": "20261018_definitiva",
+  "run_id": "20261128_174623_954450",
   "values": {
+    "run_id": "20261128_174623_954450",
     "tasks_ok": 4420,
     "tasks_na": 446,
+    "tasks_no_convergence": 0,
     "combinations": 144,
     "sem_ok": 128,
     "sem_na": 16,

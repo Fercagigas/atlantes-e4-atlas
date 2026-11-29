@@ -7,8 +7,7 @@ from pathlib import Path
 import ast, base64, collections, csv, gzip, hashlib, io, json, math, re, shutil, sys, tarfile
 from datetime import datetime, timezone
 
-SITE = Path(__file__).resolve().parents[1]
-ROOT = SITE.parent
+from paths import ROOT, SITE
 UNITS = {'mundo':'Mundo','asia_pacifico':'Asia-Pacífico (curada)', 'asia_pacifico_i8global':'Asia-Pacífico · I8 global','AFR':'África','AMR':'Américas','EMR':'Mediterráneo Oriental','EUR':'Europa','SEAR':'Asia Sudoriental','WPR':'Pacífico Occidental'}
 def clean(v):
     if isinstance(v,float) and not math.isfinite(v): return None

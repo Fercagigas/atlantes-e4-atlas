@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="495" height="230" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 230" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="495" height="230"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-230)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="8" y="215" style="font-family: ArialB; font-size: 12px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,430) scale(1,-1)">Gaussian discovery · D059</text>
+			<path d="M 65,63 L 65,127 Z" style="stroke: rgb(43%,32%,53%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<polygon points="65 127, 62.66349 121.4736, 67.33651 121.4736" style="stroke: rgb(43%,32%,53%); stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,32%,53%); fill-rule: evenodd;"/>
+			<path d="M 82.247942,50.148639 L 382.752058,139.851361 Z" style="stroke: rgb(43%,32%,53%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<polygon points="382.7521 139.8514, 376.7883 140.5095, 378.1249 136.0317" style="stroke: rgb(43%,32%,53%); stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,32%,53%); fill-rule: evenodd;"/>
+			<path d="M 400,127 L 400,63 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<polygon points="400 63, 402.3365 68.52637, 397.6635 68.52637" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<path d="M 83,45 L 382,45 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<polygon points="382 45, 376.4736 47.33651, 376.4736 42.66349" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<circle cx="65" cy="145" r="18" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,94%,94%); fill-rule: evenodd;"/>
+			<text x="60.3330078125" y="141" style="font-family: ArialB; font-size: 12px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,282) scale(1,-1)">G</text>
+			<circle cx="400" cy="145" r="18" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,94%,94%); fill-rule: evenodd;"/>
+			<text x="395.6669921875" y="141" style="font-family: ArialB; font-size: 12px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,282) scale(1,-1)">A</text>
+			<circle cx="65" cy="45" r="18" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,94%,94%); fill-rule: evenodd;"/>
+			<text x="60.6669921875" y="41" style="font-family: ArialB; font-size: 12px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,82) scale(1,-1)">C</text>
+			<circle cx="400" cy="45" r="18" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(90%,94%,94%); fill-rule: evenodd;"/>
+			<text x="391.6591796875" y="41" style="font-family: ArialB; font-size: 12px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,82) scale(1,-1)">I13</text>
+		</g>
+	</g>
+</svg>

@@ -1,10 +1,11 @@
 {
   "result": "PASS",
-  "views": 11,
+  "views": 15,
   "model_combinations": 144,
   "regional_case_combinations": 144,
   "context_case_combinations": 144,
   "measurement_selections": 54,
+  "homepage_scopes": 2,
   "checks": [
     "Separate Asia-Pacific and international findings, seven global population rows and scoped conclusions",
     "Homepage estimates and intervals agree with the definitive paper",
@@ -28,6 +29,5 @@
     "Sensitivity originals and C9",
     "Document downloads"
   ],
-  "limitation": "Plotly rendering is stubbed; real Plotly validates the generated trace/layout schemas. This is DOM logic testing, not browser rendering or responsive visual QA.",
-  "homepage_scopes": 2
+  "limitation": "Plotly rendering is stubbed; real Plotly validates the generated trace/layout schemas. This is DOM logic testing, not browser rendering or responsive visual QA."
 }

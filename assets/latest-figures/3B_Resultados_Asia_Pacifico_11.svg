@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="495" height="189" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 189" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="495" height="189"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-189)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="0" y="174" style="font-family: ArialB; font-size: 11px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,348) scale(1,-1)">IC del 95% · combinación de Rubin</text>
+			<path d="M 225,25 L 225,154 Z" style="stroke: rgb(39%,46%,50%); stroke-linecap: butt; stroke-width: 1; stroke-dasharray: 2, 2;"/>
+			<text x="0" y="142" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,284) scale(1,-1)">A → I13</text>
+			<path d="M 279.669777,145 L 411.339011,145 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="345.5043937123547" cy="145" r="3" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="443" y="142" style="font-family: Arial; font-size: 8px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,284) scale(1,-1)">0,556</text>
+			<text x="0" y="111" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,222) scale(1,-1)">C → A</text>
+			<path d="M 347.482555,114 L 427.324126,114 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="387.40334051594436" cy="114" r="3" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="443" y="111" style="font-family: Arial; font-size: 8px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,222) scale(1,-1)">0,750</text>
+			<text x="0" y="80" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,160) scale(1,-1)">C → G</text>
+			<path d="M 359.259356,83 L 435,83 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="397.12967800056754" cy="83" r="3" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="443" y="80" style="font-family: Arial; font-size: 8px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,160) scale(1,-1)">0,795</text>
+			<text x="0" y="49" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,98) scale(1,-1)">C → I13</text>
+			<path d="M 269.87701,52 L 391.423133,52 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 2;"/>
+			<circle cx="330.6500714242421" cy="52" r="3" style="stroke: rgb(0%,0%,0%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="443" y="49" style="font-family: Arial; font-size: 8px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,98) scale(1,-1)">0,488</text>
+		</g>
+	</g>
+</svg>

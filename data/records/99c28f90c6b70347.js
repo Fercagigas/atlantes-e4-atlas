@@ -1,0 +1,1 @@
+window.ATLAS_RECORD("99c28f90c6b70347",{"files":[{"name":"revision_metodologica_15p.pdf","source":"publicacion/revision_bibliografica/metodos_desde_cero/revision_metodologica_15p.pdf","sha256":"62781812400ad9a353e8cb4a0b3f53266e430f583b67bb82116e8c5d0794c5d0","bytes":430809,"ext":".pdf","url":"documents/revision_bibliografica/metodos_desde_cero/revision_metodologica_15p.pdf"}]});

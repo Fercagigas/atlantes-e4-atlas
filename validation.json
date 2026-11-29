@@ -1,10 +1,10 @@
 {
   "result": "PASS",
-  "catalog_entries": 5004,
-  "original_files": 19580,
-  "result_files_covered": 19487,
-  "bytes_verified": 1575609817,
-  "site_bytes": 761978337,
+  "catalog_entries": 7823,
+  "original_files": 33851,
+  "result_files_covered": 20127,
+  "bytes_verified": 2454786556,
+  "site_bytes": 962757242,
   "data_tables": {
     "primary_coefficients": 672,
     "application": 768,
@@ -15,7 +15,7 @@
     "joint_metrics": 91,
     "coverage": 144
   },
-  "measurement_sources_verified": 270,
+  "measurement_sources_verified": 234,
   "context_and_paper_sources_verified": 326,
-  "browser_visual_review": "Not executed: no browser available through the session UI tool."
+  "browser_visual_review": "See validation-browser.json for the separately recorded browser review."
 }

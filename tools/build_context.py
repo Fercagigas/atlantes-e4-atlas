@@ -4,8 +4,7 @@ import hashlib
 import json
 import math
 
-ROOT=Path(__file__).resolve().parents[2]
-SITE=ROOT/'GithubPages'
+from paths import ROOT, SITE, require_complete
 
 def clean(value):
     if isinstance(value,float) and not math.isfinite(value):return None
@@ -15,7 +14,7 @@ def clean(value):
 
 def main():
     manifest=json.loads((ROOT/'resultados/_procedencia/manifiesto.json').read_text(encoding='utf-8'))
-    assert manifest['run_id']=='20261018_definitiva' and manifest['finalized']
+    require_complete(manifest)
     output={'run_id':manifest['run_id'],'analyses':{},'sources':{}}
     for unit in manifest['parametros']['unidades']:
         for sample in ['depurada','completa']:

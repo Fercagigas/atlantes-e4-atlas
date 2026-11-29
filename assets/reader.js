@@ -75,7 +75,7 @@ function drawRegion(unit) {
   const edges=record.edges.map(([a,b,v])=>[blockCode[a],blockCode[b],v]);
   document.querySelectorAll('[data-network-region]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.networkRegion===unit)));
   const note=record.state!=='ok'?'La muestra quedó por debajo del mínimo de países para estimar la red.':edges.length?'Selecciona una región para comparar sus conexiones. Cada cifra resume la asociación entre dos funciones teniendo en cuenta las demás.':'La estimación regional quedó sin conexiones por encima del corte.';
-  document.querySelector('#regional-network-result').innerHTML='<h3>'+unitLabels[unit]+' · '+record.n+' países</h3>'+(record.state==='ok'?networkGraphic(edges):'')+'<p>'+note+'</p><small>Muestra depurada · campaña del 4 de noviembre · mediana de cinco imputaciones · |parcial| &gt; 0,01.</small>';
+  document.querySelector('#regional-network-result').innerHTML='<h3>'+unitLabels[unit]+' · '+record.n+' países</h3>'+(record.state==='ok'?networkGraphic(edges):'')+'<p>'+note+'</p><small>Muestra depurada · '+esc(record.method)+' · Ejecución '+esc(record.run_id)+'.</small>';
 }
 
 function qcaLesson() {
@@ -124,7 +124,7 @@ function lessonFor(view) {
     }
     case 'modelos':return semModelLessons();
     case 'contexto':return contextLessons();
-    case 'moderacion':return ['I1','I2'].map(m=>[m+' · '+IND[m],'Mundo · 201 países. Número de rutas cuya asociación varía con el indicador según el criterio exploratorio del informe (BH < 0,10).',bars(['C1','C7','C9','C10M'].map(c=>[c,L.moderation.filter(r=>r.unidad==='mundo'&&r.muestra==='completa'&&r.casuistica===c&&r.moderador===m&&r.significativo_fdr==='True').length]),4)]);
+    case 'moderacion':return ['I1','I2'].map(m=>[m+' · '+IND[m],'Mundo · 201 países. Número de rutas cuya asociación varía con el indicador según el criterio exploratorio del informe (BH < 0,10).',bars(lvSignificantCounts(m),Math.max(1,...lvSignificantCounts(m).map(r=>r[1])))]);
     case 'robustez':{
       const rows=D.tables.country_influence.filter(r=>r.unit===state.robunit&&r.sample===state.sample&&r.specification===state.robcase&&r.quantity===state.quantity&&Number.isFinite(r.change)).sort((a,b)=>Math.abs(b.change)-Math.abs(a.change));
       if(rows.length)return rows.slice(0,3).map(r=>['Al omitir '+r.iso3,D.units[r.unit]+' · '+state.sample+' · '+r.specification+' · '+(Q[r.quantity]||r.quantity)+'. Se compara la estimación en la muestra con la obtenida al retirar un país.',diagramRow(['Muestra: '+fmt(r.reference),'Sin '+r.iso3+': '+fmt(r.point),'Cambio: '+fmt(r.change)],2)]);
@@ -141,7 +141,7 @@ function lessonFor(view) {
       return groups.length?groups.map(g=>{const r=eligible.find(item=>item.group===g),f=r.figures[0];return [g,(UL[r.unit]||r.unit)+' · '+titleMethod(r.method),'<img class="reader-original" src="'+esc(f.url)+'" alt="'+esc(f.name)+'">']}):[['Galería','Selecciona otra población para consultar figuras.',diagramRow(['Población','Muestra','Figura'],2)]];
     }
     case 'catalogo':return archives.map(([key,num])=>[({ok:'Resultados disponibles',no_aplicable:'Análisis no aplicables',documento:'Documentación'})[key]||key,'Colección de octubre · '+countText(num)+' de '+countText(D.meta.records)+' entradas del archivo.',bars([[key,num]],D.meta.records)]);
-    case 'documentacion':return sequence(['World Map 2025','Análisis ATLANTES','Atlas de resultados'],[['Fuente de los indicadores','World Map 2025 reúne las puntuaciones nacionales de cuidados paliativos.'],['De las puntuaciones a las estimaciones','La colección de octubre conserva modelos, intervalos y sensibilidades. Los análisis de noviembre amplían el estudio de combinaciones y órdenes.'],['Autoría y procedencia','Fernando Cagigas y Laura Monzón · Proyecto ATLANTES, Universidad de Navarra. Cada colección identifica la población y el método que produjo la cifra.']]);
+    case 'documentacion':return sequence(['World Map 2025','Análisis ATLANTES','Atlas de resultados'],[['Fuente de los indicadores','World Map 2025 reúne las puntuaciones nacionales de cuidados paliativos.'],['De las puntuaciones a las estimaciones','La colección reúne modelos, intervalos, sensibilidades y análisis complementarios de las ejecuciones verificadas que identifica el manifiesto.'],['Autoría y procedencia','Fernando Cagigas y Laura Monzón · Proyecto ATLANTES, Universidad de Navarra. Cada colección identifica la población y el método que produjo la cifra.']]);
   }
 }
 function intervalGraphic(point,low,high){

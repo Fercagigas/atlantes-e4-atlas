@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="495" height="65" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 65" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="495" height="65"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-65)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="4.0" y="23" width="36.0" height="24" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(86%,91%,99%); fill-rule: evenodd;"/>
+			<text x="17.721923828125" y="31" style="font-family: ArialB; font-size: 11px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,62) scale(1,-1)">G</text>
+			<rect x="229.5" y="23" width="36.0" height="24" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(98%,90%,83%); fill-rule: evenodd;"/>
+			<text x="243.528076171875" y="31" style="font-family: ArialB; font-size: 11px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,62) scale(1,-1)">A</text>
+			<path d="M 43,35 L 225.5,35 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<polygon points="225.5 35, 219.9736 37.33651, 219.9736 32.66349" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<rect x="455.0" y="23" width="36.0" height="24" rx="5" ry="5" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(83%,93%,91%); fill-rule: evenodd;"/>
+			<text x="469.028076171875" y="31" style="font-family: ArialB; font-size: 11px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,62) scale(1,-1)">C</text>
+			<path d="M 268.5,35 L 451,35 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1.7;"/>
+			<polygon points="451 35, 445.4736 37.33651, 445.4736 32.66349" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="0" y="4" style="font-family: Arial; font-size: 8px;fill: rgb(39%,46%,50%); stroke:none;" transform="translate(0,8) scale(1,-1)">Un orden permitido entre seis; no es una secuencia descubierta.</text>
+		</g>
+	</g>
+</svg>

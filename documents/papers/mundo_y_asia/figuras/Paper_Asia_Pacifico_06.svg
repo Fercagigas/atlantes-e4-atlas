@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="495" height="180" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 180" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="495" height="180"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-180)" style="clip-path: url(#clip)">
+		<g transform="">
+			<path d="M 261.70824,17.808943 L 460.79176,85.191057 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="460.7918 85.19106, 455.8053 85.55893, 457.0538 81.8703" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<path d="M 34.20824,85.191057 L 233.29176,17.808943 Z" style="stroke: rgb(43%,32%,53%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="233.2918 17.80894, 229.5538 21.1297, 228.3053 17.44107" style="stroke: rgb(43%,32%,53%); stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,32%,53%); fill-rule: evenodd;"/>
+			<path d="M 34.20824,94.808943 L 233.29176,162.191057 Z" style="stroke: rgb(43%,32%,53%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="233.2918 162.1911, 228.3053 162.5589, 229.5538 158.8703" style="stroke: rgb(43%,32%,53%); stroke-linecap: butt; stroke-width: 1; fill: rgb(43%,32%,53%); fill-rule: evenodd;"/>
+			<path d="M 35,90 L 460,90 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="460 90, 455.3947 91.94709, 455.3947 88.05291" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<path d="M 261.70824,162.191057 L 460.79176,94.808943 Z" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 3, 2;"/>
+			<polygon points="460.7918 94.80894, 457.0538 98.1297, 455.8053 94.44107" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<rect x="347.54541015625" y="54.5" width="27.4091796875" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="350.54541015625" y="56.5" style="font-family: ArialB; font-size: 11px;fill: rgb(3%,49%,51%); stroke:none;" transform="translate(0,113) scale(1,-1)">0,55</text>
+			<rect x="120.04541015625" y="54.5" width="27.4091796875" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="123.04541015625" y="56.5" style="font-family: ArialB; font-size: 11px;fill: rgb(43%,32%,53%); stroke:none;" transform="translate(0,113) scale(1,-1)">0,75</text>
+			<rect x="120.04541015625" y="131.5" width="27.4091796875" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="123.04541015625" y="133.5" style="font-family: ArialB; font-size: 11px;fill: rgb(43%,32%,53%); stroke:none;" transform="translate(0,267) scale(1,-1)">0,79</text>
+			<rect x="161.54541015625" y="93.0" width="27.4091796875" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="164.54541015625" y="95.0" style="font-family: ArialB; font-size: 11px;fill: rgb(3%,49%,51%); stroke:none;" transform="translate(0,190) scale(1,-1)">0,40</text>
+			<rect x="344.486572265625" y="131.5" width="33.52685546875" height="15.0" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="347.486572265625" y="133.5" style="font-family: ArialB; font-size: 11px;fill: rgb(3%,49%,51%); stroke:none;" transform="translate(0,267) scale(1,-1)">0,12†</text>
+			<ellipse cx="20.0" cy="90.0" rx="15.0" ry="10.0" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(87%,93%,94%); fill-rule: evenodd;"/>
+			<text x="16.028076171875" y="86.0" style="font-family: ArialB; font-size: 11px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,172) scale(1,-1)">C</text>
+			<ellipse cx="247.5" cy="167.0" rx="15.0" ry="10.0" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(87%,93%,94%); fill-rule: evenodd;"/>
+			<text x="243.221923828125" y="163" style="font-family: ArialB; font-size: 11px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,326) scale(1,-1)">G</text>
+			<ellipse cx="247.5" cy="13.0" rx="15.0" ry="10.0" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(87%,93%,94%); fill-rule: evenodd;"/>
+			<text x="243.528076171875" y="9" style="font-family: ArialB; font-size: 11px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,18) scale(1,-1)">A</text>
+			<ellipse cx="475.0" cy="90.0" rx="15.0" ry="10.0" style="stroke: rgb(3%,49%,51%); stroke-linecap: butt; stroke-width: 1; fill: rgb(87%,93%,94%); fill-rule: evenodd;"/>
+			<text x="471.33154296875" y="86.0" style="font-family: ArialB; font-size: 11px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,172) scale(1,-1)">Y</text>
+		</g>
+	</g>
+</svg>

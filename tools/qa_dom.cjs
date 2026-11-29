@@ -3,7 +3,7 @@
    Install QA-only dependency outside the published folder. */
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {JSDOM}=require(process.argv[2]||'jsdom');
-const root=path.resolve(__dirname,'..');
+const root=path.resolve(process.env.ATLANTES_SITE||path.resolve(__dirname,'..'));
 const html=fs.readFileSync(path.join(root,'index.html'),'utf8').replace(/<script[^>]*src="[^"]+"[^>]*><\/script>/g,'');
 const dom=new JSDOM(html,{url:'http://localhost/',runScripts:'outside-only',pretendToBeVisual:true});
 const w=dom.window,errors=[],plots=[];
@@ -43,8 +43,34 @@ async function run(){
  assert(!w.document.querySelector('#nav a[href="#comparar"]'));
  assert(!w.document.querySelector('#nav a[href="#asia"]'));
  assert(!w.document.querySelector('#nav a[href="#europa"]'));
- const views=['medicion','regiones','modelos','contexto','robustez','simulacion','complementarios','catalogo','figuras','metodologia','documentacion'];
+ const views=['medicion','regiones','modelos','contexto','moderacion','qca','bosques','dependencias','robustez','simulacion','complementarios','catalogo','figuras','metodologia','documentacion'];
  for(const view of views){w.eval(`state.view=${JSON.stringify(view)};render()`);await tick();assert(w.document.querySelector('#main h1'),view+' missing heading');assert(!w.document.querySelector('#main').textContent.includes('No se ha podido cargar parte'),view+' rendering error');}
+ w.eval("state.view='bosques';render()");
+ assert.deepEqual(Array.from(plots.filter(p=>p.id==='lf-rmse').at(-1).traces[0].x),Array.from(w.ATLAS_LATEST.forest.rmse),'Forest errors come from the current calculation');
+ assert.deepEqual(Array.from(plots.filter(p=>p.id==='lf-repeat').at(-1).traces[0].y),Array.from(w.ATLAS_LATEST.forest.repeat_percent),'Repeat distribution comes from current held-out arrivals');
+ w.eval("state.view='modelos';render()");
+ for(const option of Array.from(w.document.querySelector('#ls-case').options)){
+  const select=w.document.querySelector('#ls-case');select.value=option.value;select.onchange();
+  const source=w.ATLAS_LATEST.sem[option.value].filter(r=>r.estimate_pooled!=null&&r.ci_lower!=null&&r.ci_upper!=null);
+  assert.deepEqual(Array.from(plots.filter(p=>p.id==='ls-chart').at(-1).traces[0].x),Array.from(source,r=>r.estimate_pooled),'Every SEM selector, including learned C10, resolves to its actual coefficients');
+ }
+ w.eval("state.view='qca';render()");
+ for(const [key,data] of Object.entries(w.ATLAS_LATEST.qca)){
+  const [unit,sample]=key.split('/');
+  w.document.querySelector('#lq-unit').value=unit;
+  w.document.querySelector('#lq-sample').value=sample;
+  w.document.querySelector('#lq-sample').onchange();
+  const plot=plots.filter(p=>p.id==='lq-levels').at(-1);
+  assert.deepEqual(Array.from(plot.traces[0].y),Object.values(data.levels),key+' uses its own outcome counts');
+ }
+ w.eval("state.view='moderacion';render()");
+ for(const unit of Object.keys(w.ATLAS_DATA.units))for(const sample of ['depurada','completa']){
+  w.document.querySelector('#lm-unit').value=unit;
+  w.document.querySelector('#lm-sample').value=sample;
+  w.document.querySelector('#lm-sample').onchange();
+  const expected=[...new Set(w.ATLAS_LATEST.moderation.filter(r=>r.unidad===unit&&r.muestra===sample).map(r=>r.casuistica))];
+  assert.deepEqual(Array.from(w.document.querySelector('#lm-case').options,o=>o.value),expected,unit+'/'+sample+' displays its actual models');
+ }
  for(const unit of Object.keys(w.ATLAS_DATA.units))for(const sample of ['depurada','completa']){
   w.eval(`Object.assign(state,{view:'regiones',unit:'${unit}',sample:'${sample}'});render()`);
   assert.equal(w.document.querySelectorAll('[data-region-case]').length,8,'Eight stacked cases for '+unit);
@@ -125,7 +151,16 @@ async function run(){
  }
  const paperLinks=['documents/definitiva/paper/manuscript/manuscript.pdf','documents/definitiva/paper/supplement/supplement.pdf'];
  for(const file of paperLinks)assert(fs.existsSync(path.join(root,file)));
- const issues=plots.flatMap(p=>{try{return (plotlyValidate(p.traces,p.layout)||[]).filter(e=>e.code!=='unused').map(e=>({plot:p.id,...e}))}catch(e){return [{plot:p.id,error:e.message}]}});
+ const issues=plots.flatMap(p=>{try{return (plotlyValidate(p.traces,p.layout)||[]).filter(e=>{
+  if(e.code==='unused')return false;
+  const trace=p.traces[e.trace];
+  if(e.code==='invisible'&&trace?.x?.length===0&&trace?.y?.length===0)return false;
+  // Plotly compares symbol-array identities after defaults, even when every value is unchanged.
+  if(e.code==='dynamic'&&e.astr==='marker.symbol'&&Array.isArray(trace?.marker?.symbol)&&trace.marker.symbol.every(s=>s==='circle'||s==='circle-open')){
+   const match=e.msg.match(/set to '([^']*)'.*reset to '([^']*)'/);if(match&&match[1]===match[2])return false;
+  }
+  return true;
+ }).map(e=>({plot:p.id,...e}))}catch(e){return [{plot:p.id,error:e.message}]}});
  fs.writeFileSync(path.join(root,'validation-plotly.json'),JSON.stringify(issues,null,2));
  assert.equal(issues.length,0,JSON.stringify(issues.slice(0,8)));
  assert.equal(errors.length,0,errors.join('\n'));

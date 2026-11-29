@@ -4,7 +4,7 @@ Fernando Cagigas and Laura Monzón
 
 ## S1 Scope and analytical identity
 
-This supplement uses the definitive collection `20261018_definitiva`. All six WHO regions, the world, curated Asia-Pacific and its I8 recoding were included, with cleaned and complete samples. Curated Asia-Pacific combines South-East Asian and Western Pacific contexts; it is not an additional WHO region. The world contains regional countries. C1 is primary retrospectively, rather than preregistered. C6 remains withdrawn.
+This supplement uses the definitive collection `20261128_174623_954450`. All six WHO regions, the world, curated Asia-Pacific and its I8 recoding were included, with cleaned and complete samples. Curated Asia-Pacific combines South-East Asian and Western Pacific contexts; it is not an additional WHO region. The world contains regional countries. C1 is primary retrospectively, rather than preregistered. C6 remains withdrawn.
 
 The execution produced 4420 successful and 446 non-applicable tasks. Across the 144 population/sample/case combinations, 128 SEM outputs were estimable and 16 non-applicable. The latter are the South-East Asian models at N=10, below the specified minimum of 15. No unavailable estimate is represented as zero.
 

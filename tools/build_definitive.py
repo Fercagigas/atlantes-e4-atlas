@@ -6,6 +6,7 @@ import collections
 import gzip
 import hashlib
 import json
+import os
 import shutil
 from datetime import datetime, timezone
 
@@ -122,12 +123,12 @@ def main():
         src = p.relative_to(ROOT).as_posix()
         item = {'name': p.name, 'source': src, 'sha256': sha, 'bytes': len(raw), 'ext': p.suffix.lower()}
         inventory.append({'source': src, 'sha256': sha, 'bytes': len(raw)})
-        if p.is_relative_to(ROOT/'publicacion/definitiva'):
-            dest = 'documents/definitiva/'+p.relative_to(ROOT/'publicacion/definitiva').as_posix()
+        if p.is_relative_to(ROOT/'publicacion'):
+            dest = 'documents/'+p.relative_to(ROOT/'publicacion').as_posix()
             (SITE/dest).parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(p, SITE/dest)
             # CSVs still use their compressed wrapper in the raw-data viewer.
-            if p.suffix.lower() in ['.html','.pdf','.docx','.zip','.png']:
+            if p.suffix.lower() in ['.html','.pdf','.docx','.zip','.png','.svg']:
                 item['url'] = dest
             else:
                 item['gzip'] = base64.b64encode(gzip.compress(raw, compresslevel=6, mtime=0)).decode()
@@ -155,7 +156,8 @@ def main():
             if f['ext'] in ['.pdf', '.docx', '.html', '.zip']:
                 data['documents'].append({'name': Path(f['name']).stem, 'source': f['source'], 'unit': unit, 'url': f['url'], 'edition': 'Definitiva'})
 
-    for index, p in enumerate(sorted(result_root.rglob('resultado.json'))):
+    for index, p in enumerate(sorted(p for p in result_root.rglob('resultado.json')
+                                     if '_ejecuciones' not in p.relative_to(result_root).parts)):
         parts = p.relative_to(result_root).parts
         if parts[0] in UNITS:
             u, sample, method, scope = parts[:4]
@@ -168,9 +170,25 @@ def main():
                v.get('estado','desconocido'), v.get('motivo',''))
         if index % 500 == 0:
             print('Packed', index, flush=True)
-    extra = [p for p in result_root.rglob('*') if p.is_file() and p.resolve() not in assigned]
+    extra = [p for p in result_root.rglob('*') if p.is_file() and p.resolve() not in assigned
+             and '_ejecuciones' not in p.relative_to(result_root).parts]
     for parent in sorted({p.parent for p in extra}):
         record(parent, [p for p in extra if p.parent == parent], 'archivo', 'todas', parent.name, 'unidad', kind='Procedencia')
+    # Current C10 and complementary campaigns have separate provenance. Their
+    # roots must be supplied explicitly; historical archives are never scanned.
+    for rel in json.loads(os.environ.get('ATLANTES_EXTRA_RESULT_ROOTS','[]')):
+        supplemental=(ROOT/rel).resolve()
+        assert supplemental.is_relative_to(ROOT) and supplemental!=ROOT and supplemental.is_dir(),rel
+        assert not supplemental.is_relative_to(result_root), 'Already included in primary results'
+        for p in sorted(supplemental.rglob('resultado.json')):
+            parts=p.relative_to(supplemental).parts
+            if '_ejecuciones' in parts:continue
+            original=read(p)
+            unit=next((part for part in parts if part in UNITS),'comparativa')
+            sample=next((part for part in parts if part in ('completa','depurada')),'todas')
+            record(p.parent,sorted(f for f in p.parent.rglob('*') if f.is_file()),
+                   unit,sample,p.parent.parent.name,p.parent.name,
+                   original.get('estado','desconocido'),original.get('motivo',''))
     for folder in ['publicacion/definitiva', 'memoria_trabajo/decisiones']:
         files = [p for p in (ROOT/folder).rglob('*') if p.is_file() and p.suffix in ['.md','.html','.csv','.json','.pdf','.docx','.zip','.png']
                  and (folder == 'publicacion/definitiva' or p.name.startswith('ADR-0021'))]
@@ -180,6 +198,28 @@ def main():
         parent=(ROOT/report['source']).parent
         files=[ROOT/report[k] for k in ['source','html','pdf']]
         record(parent,files,report['unit'],'ambas','informe_definitivo',parent.name,kind='Documentación')
+    # The numbered reports and population papers are the user's primary collection.
+    # Include their companion images so the editable HTML remains portable.
+    for folder in ['publicacion/informes', 'publicacion/papers/mundo_y_asia']:
+        files = [p for p in (ROOT/folder).rglob('*') if p.is_file()
+                 and 'fuentes' not in p.relative_to(ROOT/folder).parts
+                 and p.suffix in ['.pdf','.html','.md','.png','.svg']]
+        for parent in sorted({p.parent for p in files}):
+            record(parent, [p for p in files if p.parent==parent], 'documentacion',
+                   'todas', 'informes_y_papers', parent.name, kind='Documentación')
+    bibliography=[]
+    for rel in ['metodos_desde_cero/revision_metodologica_15p.pdf',
+                'sem_sistematica/revision_sistematica_SEM.pdf',
+                'sem_sistematica/SEM_explicado_sencillo.pdf']:
+        bibliography.append(ROOT/'publicacion/revision_bibliografica'/rel)
+    for parent in sorted({p.parent for p in bibliography}):
+        record(parent,[p for p in bibliography if p.parent==parent],
+               'documentacion','todas','revision_bibliografica',parent.name,kind='Documentación')
+    c10_state=read(ROOT/'memoria_trabajo/estado_c10_pipeline.json')
+    assert c10_state['estado']=='terminada' and len(c10_state['avance'])==18
+    c10_documents=ROOT/'publicacion/c10_pipeline'/c10_state['campana_id']
+    record(c10_documents,[c10_documents/'atlas_c10.pdf',c10_documents/'coeficientes_sem.csv'],
+           'documentacion','ambas','atlas_c10','modelos_aprendidos',kind='Documentación')
     method_files=[ROOT/'metodologia'/('metodologia.'+ext) for ext in ['tex','pdf']]
     record(ROOT/'metodologia',method_files,'documentacion','todas','metodologia','unidad',kind='Documentación')
     counts = dict(collections.Counter(r['state'] for r in records))

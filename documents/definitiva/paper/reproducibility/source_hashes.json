@@ -1,5 +1,5 @@
 {
-  "resultados/_procedencia/manifiesto.json": "3e1a1d86c4e139d6f71aecc77500d5377dc528b0f0dba9913b0b2e647f783cc0",
+  "resultados/_procedencia/manifiesto.json": "452d6f95c5a3ffe794486db81a70af1417a109bf828fb12cbb51860b1317378f",
   "resultados/asia_pacifico/depurada/00_datos/unidad/resultado.json": "17214890354959f2f3b7e6028ac7b3777344fa15d2622febf6c2acff8fc1acef",
   "resultados/asia_pacifico/depurada/02_descriptivos/unidad/resultado.json": "35bc93494756882720cfa7f01bdfd605793364a11aafa6c5649c31e97a7de557",
   "resultados/asia_pacifico/depurada/08a_sem_ml/C1/resultado.json": "485f1ceac99ec7adacbcf5ea8f0274780dd3cc4c67801b46a18aec0e2c0afc2d",
@@ -853,8 +853,8 @@
   "resultados/mundo/completa/22c_sensibilidad_integral/C9/tablas/coefficients.csv": "9b7dc77a8fcc5052d1a5d545dc5e03f53aea78fd7349a9d8b544ba523aa4f401",
   "resultados/mundo/completa/22c_sensibilidad_integral/C9/tablas/country_influence.csv": "768134c1289522a282509e8abaafc05e50e89cdfbb32a71362f54d9657e551e2",
   "resultados/simulacion/conjunta/summary.json": "2e96db3fd45423f31d1efbbb6c7dee9b52bb0325b61fe09515103ec088ea9973",
-  "resultados/simulacion/resumen/todas/tablas/metricas.csv": "f868f2c2f01cbc8c443f7f0b577af71d14bc92e99e6901edc487a8c0c30ec4a1",
-  "resultados/13b_transferencia_regional/depurada/resultado.json": "2268d9b7cdd9c44d3b177c8b50698947ddf3c8ddfcfb2757d427a61401f9851b",
-  "publicacion/BMC_Palliative_Care/applied_submission/references/verified.json": "ce30f50e48a489a59029baa0172e71c4e28cae643666b0f601fad531c01d7d16",
-  "publicacion/BMC_Palliative_Care/applied_submission/references/regional_review_corrections.json": "3a31fb39a031f0f65701152be96ea1a496f7235935d844b109c9adba8786adf9"
+  "resultados/simulacion/resumen/todas/tablas/metricas.csv": "68939c8948173043371d5e979f0c2dd56e26d50bfb914fcf577e90656a07a8de",
+  "resultados/13b_transferencia_regional/depurada/resultado.json": "6fe075233323f1aff1c81caa6ca26792a3443fd455a9fce06beec0ddb75a4392",
+  "metodologia/plantillas_publicacion/references/verified.json": "ce30f50e48a489a59029baa0172e71c4e28cae643666b0f601fad531c01d7d16",
+  "metodologia/plantillas_publicacion/references/regional_review_corrections.json": "3a31fb39a031f0f65701152be96ea1a496f7235935d844b109c9adba8786adf9"
 }

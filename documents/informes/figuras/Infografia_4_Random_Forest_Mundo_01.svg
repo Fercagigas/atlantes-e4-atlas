@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="495" height="240" preserveAspectRatio="xMinYMin meet" viewBox="0 0 495 240" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="495" height="240"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-240)" style="clip-path: url(#clip)">
+		<g transform="">
+			<text x="0" y="225" style="font-family: ArialB; font-size: 11px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,450) scale(1,-1)">RMSE fuera de muestra · menor es mejor</text>
+			<text x="0" y="203" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,406) scale(1,-1)">RF original</text>
+			<rect x="200" y="200" width="200.8375831344946" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="405.8375831344946" y="203" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,406) scale(1,-1)">0,524</text>
+			<text x="0" y="169" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,338) scale(1,-1)">Mezcla de seis órdenes</text>
+			<rect x="200" y="166" width="198.91356375046826" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="403.91356375046826" y="169" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,338) scale(1,-1)">0,519</text>
+			<text x="0" y="135" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,270) scale(1,-1)">Repetición opcional fija</text>
+			<rect x="200" y="132" width="197.6078854666934" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="402.6078854666934" y="135" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,270) scale(1,-1)">0,515</text>
+			<text x="0" y="101" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,202) scale(1,-1)">Repetición opcional ajustada</text>
+			<rect x="200" y="98" width="198.6913770337501" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="403.6913770337501" y="101" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,202) scale(1,-1)">0,518</text>
+			<text x="0" y="67" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,134) scale(1,-1)">Flexible ajustado (0-6 repeticiones)</text>
+			<rect x="200" y="64" width="199.611264389972" height="16" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(3%,49%,51%); fill-rule: evenodd;"/>
+			<text x="404.611264389972" y="67" style="font-family: Arial; font-size: 9px;fill: rgb(9%,21%,27%); stroke:none;" transform="translate(0,134) scale(1,-1)">0,521</text>
+		</g>
+	</g>
+</svg>

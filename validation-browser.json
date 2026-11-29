@@ -1,0 +1,14 @@
+{
+  "result": "PASS",
+  "checked_at": "2026-11-29T01:00:59.4152516+01:00",
+  "console_errors": 0,
+  "scope": "Desktop visual review; remaining combinations checked separately by DOM QA",
+  "run_id": "20261128_174623_954450",
+  "interaction": "EUR / depurada selected; regional counts updated",
+  "browser": "Chrome",
+  "views": [
+    "Estudio y psicometría",
+    "Random forest",
+    "QCA por niveles"
+  ]
+}
