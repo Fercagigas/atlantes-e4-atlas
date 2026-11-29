@@ -386,7 +386,7 @@
       "method": "Bosque ordenado",
       "state": "ok",
       "estimated": true,
-      "reason": "",
+      "reason": "Solo el control libre de profundidad 3 tiene evaluación completa. Los órdenes impuestos no alcanzan cobertura predictiva completa.",
       "run_id": "20261128_174623_954450",
       "source": "resultados/EUR/completa/17c_bosque_ordenado/unidad"
     },

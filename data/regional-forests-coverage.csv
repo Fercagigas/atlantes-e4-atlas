@@ -36,7 +36,7 @@ EUR,depurada,Bosque ordenado,ok,False,"Árboles factibles en algunos pliegues, p
 EUR,depurada,Repetición opcional,no_aplicable,False,Ninguna configuración completó los órdenes en la validación interna.,20261128_174623_954450,resultados/EUR/depurada/17d_bosque_repeticion/unidad
 EUR,depurada,Bosque flexible,ok,True,,20261128_174623_954450,resultados/EUR/depurada/17e_bosque_flexible/unidad
 EUR,completa,Bosque original,ok,True,,20261128_174623_954450,resultados/EUR/completa/17b_random_forest/unidad
-EUR,completa,Bosque ordenado,ok,True,,20261128_174623_954450,resultados/EUR/completa/17c_bosque_ordenado/unidad
+EUR,completa,Bosque ordenado,ok,True,Solo el control libre de profundidad 3 tiene evaluación completa. Los órdenes impuestos no alcanzan cobertura predictiva completa.,20261128_174623_954450,resultados/EUR/completa/17c_bosque_ordenado/unidad
 EUR,completa,Repetición opcional,no_aplicable,False,Ninguna configuración completó los órdenes en la validación interna.,20261128_174623_954450,resultados/EUR/completa/17d_bosque_repeticion/unidad
 EUR,completa,Bosque flexible,ok,True,,20261128_174623_954450,resultados/EUR/completa/17e_bosque_flexible/unidad
 SEAR,depurada,Bosque original,no_aplicable,False,"N observado=10; se requieren 20 países, variación de I13 y algún predictor observado.",20261128_174623_954450,resultados/SEAR/depurada/17b_random_forest/unidad

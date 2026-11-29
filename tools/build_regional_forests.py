@@ -32,6 +32,8 @@ def main():
                         grouped[(metric.get('cohorte',''),metric.get('modelo',''))].append(metric['rmse'])
                 summary=[dict(cohort=c,model=m,rmse=sum(v)/len(v),evaluations=len(v)) for (c,m),v in grouped.items()]
                 reason=result.get('motivo','')
+                if method=='17c_bosque_ordenado' and summary and all(m['model']=='libre_3' for m in summary):
+                    reason='Solo el control libre de profundidad 3 tiene evaluación completa. Los órdenes impuestos no alcanzan cobertura predictiva completa.'
                 if result['estado']=='ok' and not summary:
                     feasibility=folder/'tablas/factibilidad.csv'
                     assert feasibility.exists(),relative
