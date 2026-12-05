@@ -4,6 +4,8 @@ Explorador de la ejecución verificada `20261128_174623_954450`, terminada el 29
 
 Abre `index.html` en Chrome, Edge o Firefox actualizado. Todas las bibliotecas y datos están incluidos; no necesita servicios externos. También puede servirse con `python -m http.server 8765 --bind 127.0.0.1 --directory GithubPages` desde la raíz del proyecto.
 
+**Fe de erratas (5 de diciembre de 2026):** [GDS de India y Reino Unido, perfiles, figuras y correlaciones corregidos](corrections/2026-12-05-gds/index.html). La ejecución original se conserva y el SEM no se recalcula por este ajuste. Para reproducir las salidas desde esta rama: `python tools/build_gds_erratum.py` (NumPy, SciPy y Matplotlib).
+
 ## Contenido
 
 - Cuatro vistas adicionales: moderación I1–I4, QCA por niveles, random forest y dependencias gaussianas y orden. Todas las vistas usan las ejecuciones actuales verificadas. I3 e I4 forman parte de gobernanza y no se dispone aquí de una estimación separada de su moderación.
